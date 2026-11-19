@@ -198,6 +198,26 @@ Built and optimized an e-commerce platform from the ground up, focusing on perfo
 
 > A selection of projects that reflect my approach to building fullstack products - from architecture to interface.
 
+### 🎬 vibemotion - Multi-Account Content & AI Workflow Planner
+
+> **TanStack Start · React 19 · TypeScript · Cloudflare (Workers/D1/R2/KV) · Drizzle ORM · Tailwind CSS**
+
+**vibemotion** (Content Planner) is a production-grade, mobile-first PWA engineered for content creators to plan, organize, and orchestrate multi-account production pipelines. Built with a strict 5-layer architecture on Cloudflare's serverless edge, it features persona-based guidelines, batch scheduling, asset tracking (execution prompts, narration, quality checklists), streaming R2 voice-over audio management, and an AI Studio Prompt generator integrated with direct LLM launchers.
+
+[![Live Demo](https://img.shields.io/badge/🌐_Live_Demo-vibemotion.tartilahub.web.id-000000?style=for-the-badge&logo=cloudflare&logoColor=white)](https://vibemotion.tartilahub.web.id)
+
+---
+
+### 📖 Tartila - Interactive Islamic Education & Game Platform for Kids
+
+> **React 19 · TypeScript · Three.js · Phaser · Zustand · Supabase · Go (Fiber)**
+
+**Tartila** is an interactive educational web platform and PWA designed to make Quranic learning fun, immersive, and accessible for children. Part of the Sabil ecosystem, it features interactive Tilawati reading, 3D mascot rooms with interactive companions Tito & Tila, virtual classrooms, and gamified mini-games (Tajwid Tetris, Arabic Wordle, Doa Dungeon, Hijaiyah Pop). Engineered with a hybrid architecture utilizing Supabase for realtime multiplayer states and a Go backend as the Single Source of Truth for user profiles and mascot progression.
+
+[![Live Demo](https://img.shields.io/badge/🌐_Live_Demo-tartilahub.web.id-000000?style=for-the-badge&logo=react&logoColor=61DAFB)](https://tartilahub.web.id)
+
+---
+
 ### 🕌 Sambung Ngaji - Digital Worship & Learning Platform
 
 > **Next.js · TypeScript · Tailwind CSS**
