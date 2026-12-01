@@ -74,6 +74,21 @@ Explore additional work including **Vibemotion**, **Sambung Ngaji**, **Kas Latuk
 
 ---
 
+## Featured GitHub repositories
+
+A few public repositories that demonstrate how I approach application development and engineering tools:
+
+| Repository | What it demonstrates |
+|---|---|
+| [AgentGuardrail](https://github.com/albetsurya/agent-guardrail) | TypeScript tooling, CLI design, MCP integration, scope protection, and verification workflows |
+| [Daymark Agent Toolkit](https://github.com/albetsurya/daymark-agent-toolkit) | Shared application core, SQLite persistence, CLI, React dashboard, and MCP servers |
+| [Sambung Ngaji](https://github.com/albetsurya/sambung-ngaji) | Community-focused application workflows and full-stack product development |
+| [Kas Latukan](https://github.com/albetsurya/kas-latukan) | Lightweight finance tracking and mobile-first interface development |
+
+For the complete project stories, screenshots, and implementation context, visit **[my portfolio](https://albetsurya.my.id/work)**.
+
+---
+
 ## Technology
 
 | Area | Tools |
