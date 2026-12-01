@@ -2,11 +2,11 @@
 
 # Albet S. Kembara
 
-### Full-Stack Engineer · Product-minded Software Developer
+### Product & Full-Stack Engineer
 
 **React · Next.js · TypeScript · Go · Laravel · AI / MCP**
 
-I build reliable web applications, business systems, and developer tools — from product interfaces and APIs to databases and cloud deployment.
+I turn product requirements into reliable web applications, business systems, and developer tools — from user-facing workflows and APIs to databases and cloud deployment.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-View_Case_Studies-111827?style=for-the-badge&logo=vercel&logoColor=white)](https://albetsurya.my.id)
 [![Upwork](https://img.shields.io/badge/Upwork-Hire_Me-14A800?style=for-the-badge&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~0151fb9efc3ba02a90)
@@ -21,7 +21,7 @@ Indonesia · Remote · UTC+7
 
 ## About
 
-I'm a full-stack engineer with **2+ years of professional experience (2024–2026)**, building enterprise software and independent digital products. I work across the development lifecycle: translating requirements into interfaces, APIs, data models, integrations, and deployable applications.
+I'm a **Product & Full-Stack Engineer** with **2+ years of professional experience (2024–2026)**, building enterprise software and independent digital products. I connect product thinking with hands-on engineering: translating user and business requirements into clear workflows, interfaces, APIs, data models, integrations, and deployable applications.
 
 My focus is practical engineering: understandable architecture, reliable data flows, maintainable code, and measurable improvements for the people using the software.
 
