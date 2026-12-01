@@ -1,16 +1,17 @@
 <div align="center">
 
-# Albet Surya Kembara
+# Albet S. Kembara
 
-### Product-minded Full-Stack Engineer
-**React · Next.js · TypeScript · Go · Laravel · AI & MCP Tooling**
+### Full-Stack Engineer · Product-minded Software Developer
 
-Building reliable web applications, business systems, and developer tools — from interface architecture to APIs, databases, and deployment.
+**React · Next.js · TypeScript · Go · Laravel · AI / MCP**
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-albetsurya.my.id-111827?style=for-the-badge&logo=vercel&logoColor=white)](https://albetsurya.my.id)
+I build reliable web applications, business systems, and developer tools — from product interfaces and APIs to databases and cloud deployment.
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-View_Case_Studies-111827?style=for-the-badge&logo=vercel&logoColor=white)](https://albetsurya.my.id)
 [![Upwork](https://img.shields.io/badge/Upwork-Hire_Me-14A800?style=for-the-badge&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~0151fb9efc3ba02a90)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/albetsurya)
-[![Lynk.id](https://img.shields.io/badge/Lynk.id-Explore_My_Products-6C4CE3?style=for-the-badge)](https://lynk.id/albetsurya)
+[![Lynk.id](https://img.shields.io/badge/Lynk.id-Products_&_Services-6C4CE3?style=for-the-badge)](https://lynk.id/albetsurya)
 
 Indonesia · Remote · UTC+7
 
@@ -20,104 +21,98 @@ Indonesia · Remote · UTC+7
 
 ## About
 
-I'm a Full-Stack Engineer with **2+ years of experience** building enterprise applications and independent digital products. I work across the product lifecycle: understanding requirements, designing interfaces and data flows, developing frontend and backend systems, integrating APIs, and deploying applications.
+I'm a full-stack engineer with **2+ years of professional experience (2024–2026)**, building enterprise software and independent digital products. I work across the development lifecycle: translating requirements into interfaces, APIs, data models, integrations, and deployable applications.
 
-I care about practical engineering: clear architecture, reliable data, maintainable code, and measurable improvements to the way people work.
+My focus is practical engineering: understandable architecture, reliable data flows, maintainable code, and measurable improvements for the people using the software.
 
-### What I can help build
+## What I build
 
-- **Web applications & SaaS:** dashboards, admin panels, internal tools, and customer-facing products.
-- **Backend & APIs:** REST APIs, authentication, role-based access control, integrations, and database design.
-- **Performance & reliability:** SQL/ORM optimization, application troubleshooting, and maintainable architecture.
-- **Mobile & PWAs:** responsive web apps and cross-platform experiences.
-- **AI-enabled tools:** LLM integrations, MCP servers, agent workflows, and developer tooling.
+- **Web applications & SaaS** — dashboards, admin panels, internal tools, MVPs, and customer-facing products.
+- **Backend systems & APIs** — REST APIs, authentication, role-based access, integrations, and database design.
+- **Performance & reliability** — query optimization, debugging, refactoring, and application improvements.
+- **Mobile & PWA experiences** — responsive applications and cross-platform workflows.
+- **AI-enabled developer tools** — LLM integrations, MCP servers, agent workflows, and automation.
 
 ## Selected work
 
 ### GGF-FMS — Enterprise Field Management System
-**Full-Stack Engineer · Laravel, React, React Native, MySQL**
+**Full-Stack Engineering · Laravel, React, React Native, MySQL**
 
-Contributed to an enterprise plantation operations platform supporting **100+ sites**, spanning web dashboards and Android field applications.
+Contributed to a plantation operations platform supporting **100+ sites**, across web dashboards, APIs, and mobile field workflows.
 
 - Improved data-loading performance by **40%** through ORM query optimization.
 - Helped reduce manual reporting workload by **40%**.
-- Worked across operational features, reporting, APIs, and frontend experiences.
+- Worked on operational features, reporting, and application integrations.
 
-[Explore the portfolio case study](https://albetsurya.my.id/work/ggf-fms)
+[Read the case study](https://albetsurya.my.id/work/ggf-fms)
 
 ### Tartila — Interactive Quran Learning Platform
 **Founder & Full-Stack Engineer · React, TypeScript, Go Fiber, PostgreSQL, Phaser, Ably**
 
-Built an interactive learning ecosystem with **116+ registered users**, learning paths, six released mini-games, multiplayer experiences, and instructor features.
+Built a learning ecosystem with **116+ registered users**, learning paths, six released mini-games, multiplayer experiences, and instructor features.
 
-[Visit Tartila](https://tartilahub.web.id) · [Explore the case study](https://albetsurya.my.id/work/tartila)
+[Visit Tartila](https://tartilahub.web.id) · [Read the case study](https://albetsurya.my.id/work/tartila)
 
 ### AgentGuardrail — AI Coding Guardrails
-**Solo Systems & Product Engineer · TypeScript, Node.js, MCP**
+**Open-source project · TypeScript, Node.js, MCP**
 
-An open-source toolkit for AI coding-agent scope protection and proof-gated verification, including a CLI and six MCP tools.
+A local-first toolkit for AI coding-agent scope protection and proof-gated verification, with a CLI and six MCP tools.
 
-[View repository](https://github.com/albetsurya/agent-guardrail) · [Explore the case study](https://albetsurya.my.id/work/agent-guardrail)
+[Repository](https://github.com/albetsurya/agent-guardrail) · [Case study](https://albetsurya.my.id/work/agent-guardrail)
 
 ### Daymark Agent Toolkit
-**Solo Systems & Product Engineer · TypeScript, SQLite, React, MCP**
+**Open-source project · TypeScript, SQLite, React, MCP**
 
-A local-first productivity toolkit that shares context across a CLI, MCP servers, and a React dashboard. Includes **29 tests across 11 suites**.
+A local-first productivity toolkit connecting a shared core with a CLI, MCP servers, and a React dashboard. Includes **29 tests across 11 suites**.
 
-[View repository](https://github.com/albetsurya/daymark-agent-toolkit) · [Explore the case study](https://albetsurya.my.id/work/daymark-agent-toolkit)
+[Repository](https://github.com/albetsurya/daymark-agent-toolkit) · [Case study](https://albetsurya.my.id/work/daymark-agent-toolkit)
 
-### More projects
-
-Explore additional work including **Vibemotion**, **Sambung Ngaji**, **Kas Latukan**, and **Hasta Coffeeshop** in the full portfolio.
-
-[Browse all projects →](https://albetsurya.my.id/work)
+[**Explore all projects and case studies →**](https://albetsurya.my.id/work)
 
 ---
 
-## Featured GitHub repositories
+## Featured repositories
 
-A few public repositories that demonstrate how I approach application development and engineering tools:
+A curated selection of public work. These are the repositories I recommend exploring first:
 
-| Repository | What it demonstrates |
+| Project | Focus |
 |---|---|
-| [AgentGuardrail](https://github.com/albetsurya/agent-guardrail) | TypeScript tooling, CLI design, MCP integration, scope protection, and verification workflows |
-| [Daymark Agent Toolkit](https://github.com/albetsurya/daymark-agent-toolkit) | Shared application core, SQLite persistence, CLI, React dashboard, and MCP servers |
-| [Sambung Ngaji](https://github.com/albetsurya/sambung-ngaji) | Community-focused application workflows and full-stack product development |
-| [Kas Latukan](https://github.com/albetsurya/kas-latukan) | Lightweight finance tracking and mobile-first interface development |
+| [**AgentGuardrail**](https://github.com/albetsurya/agent-guardrail) | TypeScript, CLI architecture, MCP tools, scope protection, verification |
+| [**Daymark Agent Toolkit**](https://github.com/albetsurya/daymark-agent-toolkit) | Shared TypeScript core, SQLite, CLI, React dashboard, MCP |
+| [**Sambung Ngaji**](https://github.com/albetsurya/sambung-ngaji) | Community management, full-stack workflows, role-based access |
+| [**Kas Latukan**](https://github.com/albetsurya/kas-latukan) | Community finance tracking and mobile-first interface |
 
-For the complete project stories, screenshots, and implementation context, visit **[my portfolio](https://albetsurya.my.id/work)**.
-
----
+For product context, screenshots, and project outcomes, see the [portfolio](https://albetsurya.my.id/work).
 
 ## Technology
 
-| Area | Tools |
+| Area | Technologies |
 |---|---|
 | Frontend | React, Next.js, TypeScript, JavaScript, Tailwind CSS |
 | Backend | Go (Fiber), Node.js, Express.js, Laravel, PHP |
-| Data | PostgreSQL, MySQL, SQLite, Cloudflare D1 |
+| Databases | PostgreSQL, MySQL, SQLite, Cloudflare D1 |
 | Mobile | React Native, Progressive Web Apps |
 | Cloud & delivery | Cloudflare Workers, R2, KV, Supabase, Firebase, Docker |
 | AI engineering | LLM integration, MCP, agentic workflows, automated verification |
 
-## How I work
+## Engineering approach
 
-1. **Understand the problem** — clarify users, constraints, and the outcome that matters.
-2. **Design the solution** — define data models, API boundaries, and maintainable architecture.
-3. **Build and verify** — implement in focused increments with practical testing.
-4. **Deliver responsibly** — document important decisions and keep the application maintainable.
+1. **Clarify the problem** — users, requirements, constraints, and success criteria.
+2. **Design the system** — data models, API boundaries, and maintainable architecture.
+3. **Build incrementally** — focused implementation with practical verification.
+4. **Deliver responsibly** — document decisions and consider long-term maintainability.
 
 ## Let's work together
 
-Have an idea, an existing application that needs improvement, or a backend problem to solve? I'd be glad to discuss the scope and a practical way forward.
+Need a developer to build a product, improve an existing application, or strengthen a backend? Let's discuss your requirements.
 
-- **Hire me on Upwork:** https://www.upwork.com/freelancers/~0151fb9efc3ba02a90
-- **Portfolio & case studies:** https://albetsurya.my.id
-- **LinkedIn:** https://linkedin.com/in/albetsurya
-- **Digital products:** https://lynk.id/albetsurya
+- **Hire me on Upwork:** [upwork.com/freelancers/~0151fb9efc3ba02a90](https://www.upwork.com/freelancers/~0151fb9efc3ba02a90)
+- **Portfolio:** [albetsurya.my.id](https://albetsurya.my.id)
+- **LinkedIn:** [linkedin.com/in/albetsurya](https://linkedin.com/in/albetsurya)
+- **Products & services:** [lynk.id/albetsurya](https://lynk.id/albetsurya)
 
 ---
 
 <div align="center">
-  <sub>Thanks for visiting. Let's build useful software.</sub>
+  <sub>Build useful software. Keep learning. Share what works.</sub>
 </div>
